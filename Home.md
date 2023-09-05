@@ -11,4 +11,4 @@ Here you can find a list of all recipes provided by the data pack & mod.
 
 Here you can find a list of all previous versions of the data pack & mod.
 
-* [Versions](https://github.com/TheClassic36/Better-Craftables/wiki/All-Versions)
+* [Versions](https://github.com/TheClassic36/Better-Craftables/wiki/Versions)
