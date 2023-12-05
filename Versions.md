@@ -4,7 +4,7 @@
 
 The most recent versions of Better Craftables for each Minecraft release.
 
-* Minecraft 1.20.2 = [v1.3.1](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.3.1) - **LATEST**
+* Minecraft 1.20.2 - 1.20.3 = [v1.3.2](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.3.2) - **LATEST**
 * Minecraft 1.20 - 1.20.1 = [v1.3.0](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.3.0)
 * Minecraft 1.19.4 = [v1.2.1](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.2.1)
 * Minecraft 1.19 - 1.19.3 = [v1.0.0](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.0.0)
