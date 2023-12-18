@@ -13,9 +13,13 @@ The most recent versions of Better Craftables for each Minecraft release.
 
 The most recent versions of Better Craftables for each Minecraft development release.
 
+**1.20.5:**
+
+* Snapshot 23w51a = [v1.3.3-beta1](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.3.3-beta1) - **LATEST**
+
 **1.20.4:**
 
-* 1.20.4-rc1 = [v1.3.2](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.3.2) - **LATEST**
+* 1.20.4-rc1 = [v1.3.2](https://github.com/TheClassic36/Better-Craftables/releases/tag/v1.3.2)
 
 **1.20.3:**
 
