@@ -34,3 +34,11 @@
    * Works with all Smithing Templates, including the Netherite Upgrade Template
 
 ![image](https://i.imgur.com/Tz3DCZe.png)
+
+* Nametag recipe
+
+![image](https://i.imgur.com/sbWdJ43.png)
+
+* Gilded Blackstone recipe
+
+![image](https://i.imgur.com/XkIczaQ.png)
