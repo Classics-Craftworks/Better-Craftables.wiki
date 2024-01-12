@@ -1,3 +1,5 @@
+**Please note: this list is correct as of v1.5.0-beta2. Earlier versions will not have all of these recipes.**
+
 ## Crafting Recipes
 
 * 1 Amethyst Block -> 4 Amethyst Shards
@@ -12,7 +14,7 @@
 
 ![image](https://i.imgur.com/W0BsMUE.png)
 
-* Cobbled Deepslate instead of Cobblestone in the following recipes: *(Cobblestone will still work)*
+* Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Dripstone Blocks, Deepslate, Stone & Cobblestone in the following recipes: *(can also be used interchangably)*
 
   * Brewing Stand
   * Dispenser
@@ -20,6 +22,15 @@
   * Lever
   * Observer
   * Piston
+  * Furnace
+  * Stone Sword
+  * Stone Pickaxe
+  * Stone Axe
+  * Stone Shovel
+  * Stone Hoe
+
+![image](https://i.imgur.com/vTvf3ff.png)
+![image](https://i.imgur.com/TFhfpHo.png)
   
 * Saddle recipe
 
