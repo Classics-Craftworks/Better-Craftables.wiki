@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.5.0. Earlier versions will not have all of these recipes.
+### NOTE: This list is correct as of v1.6.0-beta2. Earlier versions will not have all of these recipes.
 
 ## Crafting Recipes
 
@@ -90,3 +90,11 @@
 	* Polished Blackstone Brick Slab
 
 ![image](https://i.imgur.com/GYrkY2o.png)
+
+* Tall Grass
+
+![image](https://i.imgur.com/zUGpRnm.png)
+
+* Large Ferns
+
+![image](https://i.imgur.com/QCoLjrG.png)
