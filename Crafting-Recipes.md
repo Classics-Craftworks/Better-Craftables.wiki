@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.6.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.
+### NOTE: This list is correct as of v1.6.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.
 
 ## Crafting Recipes
 
@@ -98,3 +98,7 @@
 * Large Ferns
 
 ![image](https://i.imgur.com/QCoLjrG.png)
+
+* Glowstone Block -> Glowstone Dust
+
+![image](https://i.imgur.com/L3qq4iA.png)
