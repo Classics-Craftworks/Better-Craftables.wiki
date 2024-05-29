@@ -107,7 +107,7 @@
 
 ![image](https://i.imgur.com/q8UCJw1.png)
 
-* Brown Mushroom Bloc
+* Brown Mushroom Block
 
 ![image](https://i.imgur.com/HZt62dW.png)
 
