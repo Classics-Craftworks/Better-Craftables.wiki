@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.6.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.
+### NOTE: This list is correct as of v1.6.0-beta5. Earlier versions will not have all of these recipes, or the recipes may have changed.
 
 ## Crafting Recipes
 
@@ -102,3 +102,16 @@
 * Glowstone Block -> Glowstone Dust
 
 ![image](https://i.imgur.com/L3qq4iA.png)
+
+* Red Mushroom Block
+
+![image](https://i.imgur.com/q8UCJw1.png)
+
+* Brown Mushroom Bloc
+
+![image](https://i.imgur.com/HZt62dW.png)
+
+* Mushroom Stem
+	* Mushrooms are interchangable - can use 3 red & 1 brown, for example
+
+![image](https://i.imgur.com/TSnD8kc.png)
