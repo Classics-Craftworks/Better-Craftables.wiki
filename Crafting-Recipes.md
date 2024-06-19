@@ -1,4 +1,4 @@
-### NOTE: This list is correct as of v1.6.0. Earlier versions will not have all of these recipes, or the recipes may have changed.
+### NOTE: This list is correct as of v2.0.0-alpha1. Earlier versions will not have all of these recipes, or the recipes may have changed.
 
 ## Crafting Recipes
 
@@ -115,3 +115,8 @@
 	* Mushrooms are interchangable - can use 3 red & 1 brown, for example
 
 ![image](https://i.imgur.com/TSnD8kc.png)
+
+* Wool to String
+	* Any wool colour works!
+
+![image](https://i.imgur.com/i2F1zMD.png)
