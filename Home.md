@@ -17,4 +17,4 @@ Here you can find a list of all previous versions of the data pack & mod.
 
 Here you can find a list of everyone who has contributed to Better Craftables.
 
-* [Versions](https://github.com/TheClassic36/Better-Craftables/wiki/Credits)
+* [Credits](https://github.com/TheClassic36/Better-Craftables/wiki/Credits)
