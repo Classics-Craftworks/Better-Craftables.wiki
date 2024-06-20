@@ -1,6 +1,6 @@
 **NOTE: This list is correct as of v1.6.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
-## Smelting Recipes
+***
 
 * 1 Block of Raw Ore -> 1 Block of Ore
 
