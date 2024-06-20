@@ -1,6 +1,6 @@
 **NOTE: This list is correct as of v2.0.0-alpha1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
-## Crafting Recipes
+***
 
 * 1 Amethyst Block -> 4 Amethyst Shards
 
