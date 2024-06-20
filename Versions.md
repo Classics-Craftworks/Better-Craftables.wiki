@@ -1,5 +1,3 @@
-# Versions
-
 ## 1.21
 | Minecraft Version | Better Craftables Version |
 | :--: | :--: |
