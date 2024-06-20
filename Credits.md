@@ -10,9 +10,7 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
    - Unpackable Wool
 
 ### Accepted Suggestions
-
 * [HexedHero](https://github.com/TheClassic36/Better-Craftables/issues/1)
    - Cobweb recipe
-
 * [babarsc](https://github.com/TheClassic36/Better-Craftables/issues/4)
    - Wool to String recipe
