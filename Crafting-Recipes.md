@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.0.0-alpha1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.0.0-alpha2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -18,12 +18,15 @@
 
   * Blast Furnace
   * Brewing Stand
+  * Furnace
   * Dispenser
   * Dropper
   * Lever
   * Observer
   * Piston
-  * Furnace
+  * Redstone Comparator
+  * Redstone Repeater
+  * Stonecutter
   * Stone Sword
   * Stone Pickaxe
   * Stone Axe
@@ -33,6 +36,9 @@
 ![image](https://i.imgur.com/vTvf3ff.png)
 ![image](https://i.imgur.com/TFhfpHo.png)
 ![image](https://i.imgur.com/jKLDQgx.png)
+![image](https://i.imgur.com/JnN8tA3.png)
+![image](https://i.imgur.com/xBtOIQR.png)
+![image](https://i.imgur.com/wTkRN53.png)
   
 * Saddle recipe
 
@@ -120,3 +126,7 @@
 	* Any wool colour works!
 
 ![image](https://i.imgur.com/i2F1zMD.png)
+
+* Sticky Pistons can be crafted with Honey Bottles
+
+![image](https://i.imgur.com/BgnKY7f.png)
