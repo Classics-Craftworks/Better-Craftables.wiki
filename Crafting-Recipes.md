@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.0.0-alpha2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.0.0-alpha3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -74,7 +74,7 @@
 
 ![image](https://i.imgur.com/JBZct57.png)
 
-* Armor Stands can be crafted with any of the following slabs:
+* Armor Stands & Grindstones can be crafted with any of the following slabs:
 	* Stone Slab
 	* Cobblestone Slab
 	* Mossy Cobblestone Slab
