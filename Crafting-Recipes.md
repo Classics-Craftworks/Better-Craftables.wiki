@@ -94,6 +94,9 @@
 	* Blackstone Slab
 	* Polished Blackstone Slab
 	* Polished Blackstone Brick Slab
+        * Tuff Slab
+        * Polished Tuff Slab
+        * Tuff Brick Slab
 
 ![image](https://i.imgur.com/GYrkY2o.png)
 
