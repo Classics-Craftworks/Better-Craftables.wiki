@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.0.0-alpha3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.0.0-alpha4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -135,3 +135,7 @@
 * Sticky Pistons can be crafted with Honey Bottles
 
 ![image](https://i.imgur.com/BgnKY7f.png)
+
+* Gravel recipe
+
+![image](https://i.imgur.com/A7IOGfp.png)
