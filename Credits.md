@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Craftables as of v2.0.0-alpha2. 
+A list of everyone who has contributed to Better Craftables as of v2.0.0-alpha4. 
 
 Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/TheClassic36/Better-Craftables/issues/new/choose)
 
@@ -8,6 +8,7 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
 * [Vanilla Tweaks](https://vanillatweaks.net)
    - Craftable Name Tag
    - Unpackable Wool
+   - Craftable Gravel
 
 ### Accepted Suggestions
 * HexedHero
