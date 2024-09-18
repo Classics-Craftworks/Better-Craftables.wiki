@@ -1,19 +1,19 @@
 ## 1.21
 | Minecraft Version | Better Craftables Version |
 | :--: | :--: |
-| 24w33a - 24w37a |  [v2.1.0-beta5](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v2.1.0-beta5) |
-| **1.21 - 1.21.1** |  [**v2.0.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v2.0.0) |
-| 1.21-pre3 - 1.21-rc1 |  [v1.6.0-beta7](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta7) |
-| 24w21a - 1.21-pre2 |  [v1.6.0-beta6](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta6) |
-| 24w18a - 24w20a |  [v1.6.0-beta3](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta3) |
+| 24w33a - 24w38a | [v2.1.0-beta6](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v2.1.0-beta6) |
+| **1.21 - 1.21.1** | [**v2.0.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v2.0.0) |
+| 1.21-pre3 - 1.21-rc1 | [v1.6.0-beta7](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta7) |
+| 24w21a - 1.21-pre2 | [v1.6.0-beta6](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta6) |
+| 24w18a - 24w20a | [v1.6.0-beta3](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta3) |
 
 ## 1.20
 | Minecraft Version | Better Craftables Version |
 | :--: | :--: |
-| **1.20.5 - 1.20.6** |  [**v1.5.1**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.1) |
-| 24w10a - 1.20.5-rc3 |  [v1.5.0-beta17](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.0-beta17) |
-| 24w09a |  [v1.5.0-beta8](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.0-beta8) |
-| 23w51a - 24w07a |  [v1.5.0-beta7](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.0-beta7) |
+| **1.20.5 - 1.20.6** | [**v1.5.1**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.1) |
+| 24w10a - 1.20.5-rc3 | [v1.5.0-beta17](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.0-beta17) |
+| 24w09a | [v1.5.0-beta8](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.0-beta8) |
+| 23w51a - 24w07a | [v1.5.0-beta7](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.5.0-beta7) |
 | **1.20.2 - 1.20.4** | [**v1.4.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.4.0) |
 | 23w31a - 1.20.2-rc2 | [v1.3.1-beta4](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.3.1-beta4) |
 | **1.20 - 1.20.1** | [**v1.3.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.3.0) |
