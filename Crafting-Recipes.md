@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v2.0.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.1.0-beta7. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -139,3 +139,8 @@
 * Gravel recipe
 
 ![image](https://i.imgur.com/A7IOGfp.png)
+
+
+* Bundles can be crafted with Rabbit Hide
+
+![image](https://i.imgur.com/Pd0Wt22.png)
