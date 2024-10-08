@@ -54,7 +54,7 @@
 
 ![image](https://i.imgur.com/Tz3DCZe.png)
 
-* Nametag recipe
+* Name Tag recipe
 
 ![image](https://i.imgur.com/sbWdJ43.png)
 
