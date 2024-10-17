@@ -127,7 +127,7 @@
 
 ![image](https://i.imgur.com/TSnD8kc.png)
 
-* Wool to String
+* Wool -> String
 	* Any wool colour works!
 
 ![image](https://i.imgur.com/i2F1zMD.png)
@@ -139,7 +139,6 @@
 * Gravel recipe
 
 ![image](https://i.imgur.com/A7IOGfp.png)
-
 
 * Bundles can be crafted with Rabbit Hide
 
