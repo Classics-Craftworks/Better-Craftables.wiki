@@ -1,18 +1,36 @@
-**NOTE: This list is correct as of v2.1.0-beta7. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v2.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
-* 1 Amethyst Block -> 4 Amethyst Shards
+> [!WARNING]
+> **DEPRECATION NOTICE**
+>
+> The following recipes will be removed in an upcoming release of Better Craftables.
+>
+> Please use [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables) for these recipes instead.
+>
+> * 1 Amethyst Block -> 4 Amethyst Shards
+>
+> ![image](https://i.imgur.com/wMLqMer.png)
+>
+> * 9 Deepslate -> 9 Cobbled Deepslate
+>
+> ![image](https://i.imgur.com/RPojUPe.png)
+>
+> * 9 Stone -> 9 Cobblestone
+>
+> ![image](https://i.imgur.com/W0BsMUE.png)
+>
+> * Glowstone Block -> Glowstone Dust
+>
+> ![image](https://i.imgur.com/L3qq4iA.png)
+>
+> * Wool -> String
+>	* Any wool colour works!
+>
+> ![image](https://i.imgur.com/i2F1zMD.png)
 
-![image](https://i.imgur.com/wMLqMer.png)
-
-* 9 Deepslate -> 9 Cobbled Deepslate
-
-![image](https://i.imgur.com/RPojUPe.png)
-
-* 9 Stone -> 9 Cobblestone
-
-![image](https://i.imgur.com/W0BsMUE.png)
+***
 
 * Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Dripstone Blocks, Deepslate, Stone & Cobblestone in the following recipes: *(can also be used interchangably)*
 
@@ -110,10 +128,6 @@
 
 ![image](https://i.imgur.com/QCoLjrG.png)
 
-* Glowstone Block -> Glowstone Dust
-
-![image](https://i.imgur.com/L3qq4iA.png)
-
 * Red Mushroom Block
 
 ![image](https://i.imgur.com/q8UCJw1.png)
@@ -126,11 +140,6 @@
 	* Mushrooms are interchangable - can use 3 red & 1 brown, for example
 
 ![image](https://i.imgur.com/TSnD8kc.png)
-
-* Wool -> String
-	* Any wool colour works!
-
-![image](https://i.imgur.com/i2F1zMD.png)
 
 * Sticky Pistons can be crafted with Honey Bottles
 
