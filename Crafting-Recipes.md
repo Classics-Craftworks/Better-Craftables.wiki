@@ -5,7 +5,7 @@
 > [!WARNING]
 > **DEPRECATION NOTICE**
 >
-> The following recipes will be removed in an upcoming release of Better Craftables.
+> The following recipes will be removed in the upcoming v3.0.0 release of Better Craftables.
 >
 > Please use [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables) for these recipes instead.
 >
