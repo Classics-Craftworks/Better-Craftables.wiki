@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Craftables as of v3.0.0.
+A list of everyone who has contributed to Better Craftables as of v3.1.0.
 
 Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classic36-Media/Better-Craftables/issues/new/choose)
 
