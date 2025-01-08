@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.2.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -122,10 +122,6 @@
 * Bundles can be crafted with Rabbit Hide
 
 ![image](https://i.imgur.com/Pd0Wt22.png)
-
-- Alternative & Cheaper Lodestone recipe
-
-![image](https://i.imgur.com/48CVCAn.png)
 
 - Alternative Recovery Compass recipe
 
