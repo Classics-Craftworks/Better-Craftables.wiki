@@ -111,7 +111,8 @@
 
 ![image](https://i.imgur.com/TSnD8kc.png)
 
-* Sticky Pistons can be crafted with Honey Bottles
+* Alternative Sticky Piston recipe with Honey Bottles
+	* Slimeballs still work
 
 ![image](https://i.imgur.com/BgnKY7f.png)
 
@@ -119,7 +120,8 @@
 
 ![image](https://i.imgur.com/A7IOGfp.png)
 
-* Bundles can be crafted with Rabbit Hide
+* Alternative Bundle recipe with Rabbit Hide
+	* Leather still works
 
 ![image](https://i.imgur.com/Pd0Wt22.png)
 
