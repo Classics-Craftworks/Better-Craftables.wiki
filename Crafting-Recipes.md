@@ -1,8 +1,8 @@
-**NOTE: This list is correct as of v3.2.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.2.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
-* Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Dripstone Blocks, Deepslate, Stone & Cobblestone in the following recipes: *(can also be used interchangably)*
+* Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Calcite, Dripstone Blocks, Deepslate, Stone & Cobblestone in the following recipes: *(can also be used interchangably)*
 
   * Blast Furnace
   * Brewing Stand
