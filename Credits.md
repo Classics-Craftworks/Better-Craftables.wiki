@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Craftables as of v3.1.0.
+A list of everyone who has contributed to Better Craftables as of v3.2.0-beta3.
 
 Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classic36-Media/Better-Craftables/issues/new/choose)
 
@@ -8,6 +8,7 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
 * [Vanilla Tweaks](https://vanillatweaks.net)
    - Craftable Name Tag
    - Craftable Gravel
+   - Rotten Flesh to Leather
 
 ### Accepted Suggestions
 * HexedHero
