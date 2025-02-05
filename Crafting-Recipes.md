@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.2.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v3.2.0-beta5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -128,3 +128,7 @@
 - Alternative Recovery Compass recipe
 
 ![image](https://i.imgur.com/oKqQLV5.png)
+
+- 2 Short Dry Grass → 1 Tall Dry Grass
+
+![image](https://i.imgur.com/1wFU90w.png)
