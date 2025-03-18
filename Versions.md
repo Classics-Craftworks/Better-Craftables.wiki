@@ -1,7 +1,7 @@
 ## 1.21
 | Minecraft Version | Better Craftables Version |
 | :--: | :--: |
-| 1.21.5-pre2 | [v4.0.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v4.0.0-pre1) |
+| 1.21.5-pre2 - 1.21.5-pre3 | [v4.0.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v4.0.0-pre1) |
 | 25w10a - 1.21.5-pre1 | [v3.2.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.2.0-pre1) |
 | 25w06a - 25w09b | [v3.2.0-beta9](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.2.0-beta9) |
 | 25w02a - 25w05a | [v3.2.0-beta4](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.2.0-beta4) |
