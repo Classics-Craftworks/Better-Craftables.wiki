@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.1.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v4.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -133,3 +133,8 @@
 - 2 Short Dry Grass → 1 Tall Dry Grass
 
 ![image](https://i.imgur.com/1wFU90w.png)
+
+- Craftable Coral Blocks
+	* Each type of Coral Block can be crafted using their respective Fans and/or Tubes
+
+![image](https://i.imgur.com/Incq7Ng.png)
