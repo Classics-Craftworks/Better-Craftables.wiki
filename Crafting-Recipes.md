@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v4.1.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -108,7 +108,7 @@
 ![image](https://i.imgur.com/HZt62dW.png)
 
 * Mushroom Stem
-	* Mushrooms are interchangable - can use 3 red & 1 brown, for example
+	* Two of each mushroom are required - can be placed in any 2x2 arrangement
 
 ![image](https://i.imgur.com/TSnD8kc.png)
 
@@ -138,3 +138,7 @@
 	* Each type of Coral Block can be crafted using their respective Fans and/or Tubes
 
 ![image](https://i.imgur.com/Incq7Ng.png)
+
+- Alternative Bow recipe
+
+[!image](http s://i. imgur. com/YNNiauM.png)
