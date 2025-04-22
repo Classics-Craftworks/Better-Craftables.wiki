@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.1.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v4.1.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -44,7 +44,7 @@
 
 * Name Tag recipe
 
-![image](https://i.imgur.com/sbWdJ43.png)
+![image](https://i.imgur.com/p43FYIN.png)
 
 * Gilded Blackstone recipe
 
