@@ -21,4 +21,4 @@ Here you can find a list of everyone who has contributed to Better Craftables.
 
 ***
 
-###### Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+*Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.*
