@@ -141,4 +141,4 @@
 
 - Alternative Bow recipe
 
-[!image](http s://i. imgur. com/YNNiauM.png)
+![image](https://i.imgur.com/YNNiauM.png)
