@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Craftables as of v4.1.0.
+A list of everyone who has contributed to Better Craftables as of v5.0.0-beta1.
 
 Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classic36-Media/Better-Craftables/issues/new/choose)
 
@@ -11,9 +11,11 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
    - Craftable Coral Blocks 2x2
 
 ### Accepted Suggestions
-* HexedHero
+* HexedHero (GitHub)
    - [Cobweb recipe](https://github.com/Classic36-Media/Better-Craftables/issues/1)
-* vgtom4
+* vgtom4 (GitHub)
    - [Honey Bottle in Sticky Piston recipe](https://github.com/Classic36-Media/Better-Craftables/issues/6)
-* Andre_601
+* Andre_601 (SpigotMC)
    - [Cheaper Name Tag recipe](https://github.com/Classic36-Media/Better-Craftables/issues/9)
+* danteragewolfington (Discord)
+   - [Cheaper Bell recipe](https://github.com/Classic36-Media/Better-Craftables/issues/10)
