@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v4.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.0.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -27,10 +27,6 @@
 ![image](https://i.imgur.com/JnN8tA3.png)
 ![image](https://i.imgur.com/xBtOIQR.png)
 ![image](https://i.imgur.com/wTkRN53.png)
-  
-* Saddle recipe
-
-![image](https://i.imgur.com/QRO6n3n.png)
 
 * 5 String -> 1 Cobweb
 
@@ -52,7 +48,7 @@
 
 * Bell recipe
 
-![image](https://i.imgur.com/uwxVCrY.png)
+![image](https://i.imgur.com/l9DKQqn.png)
 
 * Rooted Dirt recipe
 
