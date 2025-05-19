@@ -15,31 +15,54 @@
 | Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) | Works with all Smithing Templates, including the Netherite Upgrade Template
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | -
-| Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes ([Vanilla Tweaks](https://vanillatweaks.net/))
-
+| Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
+| Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
+| Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
+| Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | -
+| Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
+| Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
+| Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
+| Rooted Dirt | ![image](https://i.imgur.com/Ujk6JRQ.png) | -
+| Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
+| Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 
 ***
 
-Alternative Stones:
+**"Alternative Stone" Recipes:**
 
-* Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Calcite, Dripstone Blocks, Deepslate, End Stone, Stone & Cobblestone can be used in in the following recipes: *(can also be used interchangably)*
+The blocks listed below can be used in most stone-based recipes:
 
-  * Blast Furnace
-  * Brewing Stand
-  * Furnace
-  * Dispenser
-  * Dropper
-  * Lever
-  * Observer
-  * Piston
-  * Redstone Comparator
-  * Redstone Repeater
-  * Stonecutter
-  * Stone Sword
-  * Stone Pickaxe
-  * Stone Axe
-  * Stone Shovel
-  * Stone Hoe
+* Andesite
+* Blackstone
+* Calcite
+* Cobbled Deepslate
+* Cobblestone
+* Deepslate
+* Diorite
+* Dripstone Blocks
+* End Stone
+* Granite
+* Stone
+* Tuff
+
+The above blocks can be used in the following recipes and can be used interchangably:
+
+* Blast Furnace
+* Brewing Stand
+* Dispenser
+* Dropper
+* Furnace
+* Lever
+* Observer
+* Piston
+* Redstone Comparator
+* Redstone Repeater
+* Stone Axe
+* Stone Hoe
+* Stone Pickaxe
+* Stone Shovel
+* Stone Sword
+* Stonecutter
 
 ![image](https://i.imgur.com/vTvf3ff.png)
 ![image](https://i.imgur.com/TFhfpHo.png)
@@ -48,80 +71,40 @@ Alternative Stones:
 ![image](https://i.imgur.com/xBtOIQR.png)
 ![image](https://i.imgur.com/wTkRN53.png)
 
+***
 
-Alternative Stone Slab recipes:
+**"Alternative Stone Slab" Recipes:**
 
-* Armor Stands & Grindstones can be crafted with any of the following slabs:
-	* Stone Slab
-	* Cobblestone Slab
-	* Mossy Cobblestone Slab
-	* Smooth Stone Slab
-	* Stone Brick Slab
-	* Mossy Stone Brick Slab
-	* Granite Slab
-	* Polished Granite Slab
-	* Diorite Slab
-	* Polished Diorite Slab
-	* Andesite Slab
-	* Polished Andesite Slab
-	* Cobbled Deepslate Slab
-	* Polished Deepslate Slab
-	* Deepslate Brick Slab
-	* Deepslate Tile Slab
-	* Blackstone Slab
-	* Polished Blackstone Slab
-	* Polished Blackstone Brick Slab
-	* Tuff Slab
-	* Polished Tuff Slab
-	* Tuff Brick Slab
-        * End Stone Brick Slab
+The blocks listed below can be used in some stone slab-based recipes:
+
+* Andesite Slab
+* Blackstone Slab
+* Cobbled Deepslate Slab
+* Cobblestone Slab
+* Deepslate Brick Slab
+* Deepslate Tile Slab
+* Diorite Slab
+* End Stone Brick Slab
+* Granite Slab
+* Mossy Cobblestone Slab
+* Mossy Stone Brick Slab
+* Polished Andesite Slab
+* Polished Blackstone Brick Slab
+* Polished Blackstone Slab
+* Polished Deepslate Slab
+* Polished Diorite Slab
+* Polished Granite Slab
+* Polished Tuff Slab
+* Smooth Stone Slab
+* Stone Brick Slab
+* Stone Slab
+* Tuff Brick Slab
+* Tuff Slab
+
+The above blocks can be used in the following recipes:
+
+* Armor Stand
+* Grindstone
 
 ![image](https://i.imgur.com/GYrkY2o.png)
 ![image](https://i.imgur.com/Stp0HOL.png)
-
-
-
-
-* Name Tag recipe
-
-![image](https://i.imgur.com/p43FYIN.png)
-
-* Gilded Blackstone recipe
-
-![image](https://i.imgur.com/XkIczaQ.png)
-
-* Rooted Dirt recipe
-
-![image](https://i.imgur.com/Ujk6JRQ.png)
-
-
-* Tall Grass
-
-![image](https://i.imgur.com/zUGpRnm.png)
-
-* Large Ferns
-
-![image](https://i.imgur.com/QCoLjrG.png)
-
-* Red Mushroom Block
-
-![image](https://i.imgur.com/q8UCJw1.png)
-
-* Mushroom Stem
-	* Two of each mushroom are required - can be placed in any 2x2 arrangement
-
-![image](https://i.imgur.com/TSnD8kc.png)
-
-* Gravel recipe
-
-![image](https://i.imgur.com/A7IOGfp.png)
-
-
-- Tall Dry Grass
-
-![image](https://i.imgur.com/1wFU90w.png)
-
-- Craftable Coral Blocks
-	* Each type of Coral Block can be crafted using their respective Fans and/or Tubes
-
-![image](https://i.imgur.com/Incq7Ng.png)
