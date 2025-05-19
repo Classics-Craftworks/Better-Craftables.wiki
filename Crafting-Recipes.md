@@ -28,9 +28,9 @@
 
 ***
 
-**"Alternative Stone" Recipes:**
+**"Alternative Stone" Recipes**
 
-The blocks listed below can be used in most stone-based recipes:
+"Alternative Stones" refers to:
 
 * Andesite
 * Blackstone
@@ -73,9 +73,9 @@ The above blocks can be used in the following recipes and can be used interchang
 
 ***
 
-**"Alternative Stone Slab" Recipes:**
+**"Alternative Stone Slab" Recipes**
 
-The blocks listed below can be used in some stone slab-based recipes:
+"Alternative Stone Slabs" refers to:
 
 * Andesite Slab
 * Blackstone Slab
