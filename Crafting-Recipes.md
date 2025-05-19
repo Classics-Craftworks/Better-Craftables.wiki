@@ -64,6 +64,8 @@ The above blocks can be used in the following recipes and can be used interchang
 * Stone Sword
 * Stonecutter
 
+Examples:
+
 ![image](https://i.imgur.com/vTvf3ff.png)
 ![image](https://i.imgur.com/TFhfpHo.png)
 ![image](https://i.imgur.com/jKLDQgx.png)
@@ -105,6 +107,8 @@ The above blocks can be used in the following recipes:
 
 * Armor Stand
 * Grindstone
+
+Examples:
 
 ![image](https://i.imgur.com/GYrkY2o.png)
 ![image](https://i.imgur.com/Stp0HOL.png)
