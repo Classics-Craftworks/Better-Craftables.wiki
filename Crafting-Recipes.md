@@ -2,6 +2,26 @@
 
 ***
 
+| Name | Recipe | Notes
+| :--: | :--: | :--: |
+| Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | -
+| Alternative Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
+| Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | -
+| Alternative Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classic36-Media/Better-Craftables/issues/6)
+| "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
+| "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
+| Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
+| Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
+| Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) | Works with all Smithing Templates, including the Netherite Upgrade Template
+| Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
+| Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | -
+| Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes ([Vanilla Tweaks](https://vanillatweaks.net/))
+
+
+***
+
+Alternative Stones:
+
 * Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Calcite, Dripstone Blocks, Deepslate, End Stone, Stone & Cobblestone can be used in in the following recipes: *(can also be used interchangably)*
 
   * Blast Furnace
@@ -28,35 +48,8 @@
 ![image](https://i.imgur.com/xBtOIQR.png)
 ![image](https://i.imgur.com/wTkRN53.png)
 
-* 5 String -> 1 Cobweb
 
-![image](https://i.imgur.com/B1CIStT.png)
-
-* Cheaper Smithing Template duplication
-   * Costs 3 Diamonds instead of 7
-   * Works with all Smithing Templates, including the Netherite Upgrade Template
-
-![image](https://i.imgur.com/Tz3DCZe.png)
-
-* Name Tag recipe
-
-![image](https://i.imgur.com/p43FYIN.png)
-
-* Gilded Blackstone recipe
-
-![image](https://i.imgur.com/XkIczaQ.png)
-
-* Bell recipe
-
-![image](https://i.imgur.com/l9DKQqn.png)
-
-* Rooted Dirt recipe
-
-![image](https://i.imgur.com/Ujk6JRQ.png)
-
-* Copper Ingots can be used to craft Powered Rails
-
-![image](https://i.imgur.com/JBZct57.png)
+Alternative Stone Slab recipes:
 
 * Armor Stands & Grindstones can be crafted with any of the following slabs:
 	* Stone Slab
@@ -84,8 +77,23 @@
         * End Stone Brick Slab
 
 ![image](https://i.imgur.com/GYrkY2o.png)
-
 ![image](https://i.imgur.com/Stp0HOL.png)
+
+
+
+
+* Name Tag recipe
+
+![image](https://i.imgur.com/p43FYIN.png)
+
+* Gilded Blackstone recipe
+
+![image](https://i.imgur.com/XkIczaQ.png)
+
+* Rooted Dirt recipe
+
+![image](https://i.imgur.com/Ujk6JRQ.png)
+
 
 * Tall Grass
 
@@ -99,34 +107,17 @@
 
 ![image](https://i.imgur.com/q8UCJw1.png)
 
-* Brown Mushroom Block
-
-![image](https://i.imgur.com/HZt62dW.png)
-
 * Mushroom Stem
 	* Two of each mushroom are required - can be placed in any 2x2 arrangement
 
 ![image](https://i.imgur.com/TSnD8kc.png)
 
-* Alternative Sticky Piston recipe with Honey Bottles
-	* Slimeballs still work
-
-![image](https://i.imgur.com/BgnKY7f.png)
-
 * Gravel recipe
 
 ![image](https://i.imgur.com/A7IOGfp.png)
 
-* Alternative Bundle recipe with Rabbit Hide
-	* Leather still works
 
-![image](https://i.imgur.com/Pd0Wt22.png)
-
-- Alternative Recovery Compass recipe
-
-![image](https://i.imgur.com/oKqQLV5.png)
-
-- 2 Short Dry Grass → 1 Tall Dry Grass
+- Tall Dry Grass
 
 ![image](https://i.imgur.com/1wFU90w.png)
 
@@ -134,7 +125,3 @@
 	* Each type of Coral Block can be crafted using their respective Fans and/or Tubes
 
 ![image](https://i.imgur.com/Incq7Ng.png)
-
-- Alternative Bow recipe
-
-![image](https://i.imgur.com/YNNiauM.png)
