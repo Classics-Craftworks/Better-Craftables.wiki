@@ -5,9 +5,7 @@
 | Name | Recipe | Notes
 | :--: | :--: | :--: |
 | Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes!
-| Alternative Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 | Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | -
-| Alternative Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classic36-Media/Better-Craftables/issues/6)
 | "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
 | Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
@@ -18,9 +16,11 @@
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
+| Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classic36-Media/Better-Craftables/issues/6)
 | Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 | Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
 | Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
+| Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
 | Rooted Dirt | ![image](https://i.imgur.com/Ujk6JRQ.png) | -
 | Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
