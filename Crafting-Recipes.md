@@ -18,7 +18,7 @@
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
-| Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | -
+| Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 | Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
 | Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
