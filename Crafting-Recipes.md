@@ -4,7 +4,7 @@
 
 | Name | Recipe | Notes
 | :--: | :--: | :--: |
-| Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | -
+| Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes!
 | Alternative Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 | Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | -
 | Alternative Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classic36-Media/Better-Craftables/issues/6)
