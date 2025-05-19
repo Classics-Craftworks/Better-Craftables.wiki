@@ -2,7 +2,7 @@
 
 ***
 
-| Name | Recipe | Notes
+| Name | Recipe | Notes |
 | :--: | :--: | :--: |
 | Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes!
 | Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | -
