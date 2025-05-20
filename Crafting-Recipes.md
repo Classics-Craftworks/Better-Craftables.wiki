@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.0.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.0.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -10,6 +10,7 @@
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
 | Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
 | Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
+| Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
 | Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) | Works with all Smithing Templates, including the Netherite Upgrade Template
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | -
