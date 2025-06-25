@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.0.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.1.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -23,7 +23,7 @@
 | Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
-| Rooted Dirt | ![image](https://i.imgur.com/Ujk6JRQ.png) | -
+| Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
 | Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 | Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 
