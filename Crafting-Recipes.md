@@ -13,7 +13,7 @@
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
 | Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) | Works with all Smithing Templates, including the Netherite Upgrade Template
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
-| Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | -
+| Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | Vanilla recipe still works.
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
