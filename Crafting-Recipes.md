@@ -4,8 +4,8 @@
 
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
-| Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes!
-| Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | -
+| Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes! Vanilla recipe still works.
+| Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | Diamonds and Iron Ingots can be swapped around. Vanilla recipe still works.
 | "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
 | Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
