@@ -23,7 +23,7 @@
 | Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
-| "Redyeing Recipes" | ![image](https://i.imgur.com/00pp8O6.png) | Dye almost any dyeable block to another colour, no matter which colour you have! Applies to: Candles, Concrete Powder, Concrete, Glazed Terracotta, Stained Glass Panes, Stained Glass and Terracotta. From [Vanilla Tweaks](https://vanillatweaks.net/)
+| "Redyeing" Recipes | ![image](https://i.imgur.com/00pp8O6.png) | See list below. From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
 | Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 | Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
@@ -114,3 +114,26 @@ Examples:
 
 ![image](https://i.imgur.com/GYrkY2o.png)
 ![image](https://i.imgur.com/Stp0HOL.png)
+
+***
+
+**"Redyeing" Recipes**
+
+Dye almost any dyeable block to another colour, no matter which colour you have!
+
+8 of the following blocks can be used alongside 1 dye to redye them to one colour:
+
+* Candles
+* Concrete Powder
+* Concrete
+* Glazed Terracotta
+* Stained Glass Panes
+* Stained Glass
+* Terracotta
+
+Examples:
+![image](https://i.imgur.com/O4oKIIS.png)
+![image](https://i.imgur.com/00pp8O6.png)
+
+![image](https://i.imgur.com/nr6qe12.png)
+![image](https://i.imgur.com/2Xsvm0c.png)
