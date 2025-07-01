@@ -132,6 +132,7 @@ Dye almost any dyeable block to another colour, no matter which colour you have!
 * Terracotta
 
 Examples:
+
 ![image](https://i.imgur.com/O4oKIIS.png)
 ![image](https://i.imgur.com/00pp8O6.png)
 
