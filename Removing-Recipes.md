@@ -1,4 +1,4 @@
-Are there recipes in Better Craftables that you don't want? No problem! Follow these steps to make Better Craftables suit your needs:
+Are there recipes in Better Craftables that don’t interest you? No problem! Follow these steps to tailor Better Craftables to your needs:
 
 ## Data Pack
 
