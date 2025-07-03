@@ -7,6 +7,8 @@ Here you can find a list of all recipes provided by the data pack & mod.
 * [Crafting Recipes](https://github.com/Classic36-Media/Better-Craftables/wiki/Crafting-Recipes)
 * [Smelting Recipes](https://github.com/Classic36-Media/Better-Craftables/wiki/Smelting-Recipes)
 
+Are there recipes in Better Craftables that don’t interest you? No problem! Follow [these steps](https://github.com/Classic36-Media/Better-Craftables/wiki/Removing-Recipes) to tailor Better Craftables to your needs.
+
 ## Versions
 
 Here you can find a list of all previous versions of the data pack & mod.
