@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.2.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.3.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -25,6 +25,7 @@
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
 | "Redyeing" Recipes | ![image](https://i.imgur.com/00pp8O6.png) | See list below. From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
+| "Sandstone Dyeing" | ![image](https://i.imgur.com/9vM3Ego.png) (Shapeless) | Combine any Sandstone block with Red Dye to craft its Red Sandstone variant. Based on [Vanilla Tweaks](https://vanillatweaks.net/).
 | Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 | Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 
