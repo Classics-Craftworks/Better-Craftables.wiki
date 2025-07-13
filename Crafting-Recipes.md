@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.3.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.3.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -23,6 +23,7 @@
 | Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
+| "Red Sandstone Dyeing" | ![image](https://i.imgur.com/TLJkuoF.png) (Shapeless) | Combine any Red Sandstone block with Yellow Dye to craft its Sandstone variant.
 | "Redyeing" Recipes | ![image](https://i.imgur.com/00pp8O6.png) | See list below. From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
 | "Sandstone Dyeing" | ![image](https://i.imgur.com/9vM3Ego.png) (Shapeless) | Combine any Sandstone block with Red Dye to craft its Red Sandstone variant. Based on [Vanilla Tweaks](https://vanillatweaks.net/).
