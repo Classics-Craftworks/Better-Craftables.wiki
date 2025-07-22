@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.3.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v5.4.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -39,15 +39,39 @@
 * Andesite
 * Blackstone
 * Calcite
+* Chiseled Deepslate
+* Chiseled Polished Blackstone
+* Chiseled Stone Bricks
+* Chiseled Tuff
+* Chiseled Tuff Bricks
 * Cobbled Deepslate
 * Cobblestone
+* Cracked Deepslate Bricks
+* Cracked Deepslate Tiles
+* Cracked Polished Blackstone Bricks
+* Cracked Stone Bricks
 * Deepslate
+* Deepslate Bricks
+* Deepslate Tiles
 * Diorite
 * Dripstone Blocks
 * End Stone
+* End Stone Bricks
 * Granite
+* Mossy Cobblestone
+* Mossy Stone Bricks
+* Polished Andesite
+* Polished Blackstone
+* Polished Blackstone Bricks
+* Polished Deepslate
+* Polished Diorite
+* Polished Granite
+* Polished Tuff
+* Smooth Stone
 * Stone
+* Stone Bricks
 * Tuff
+* Tuff Bricks
 
 The above blocks can be used in the following recipes and can be used interchangably:
 
@@ -70,8 +94,8 @@ The above blocks can be used in the following recipes and can be used interchang
 
 Examples:
 
-![image](https://i.imgur.com/vTvf3ff.png)
-![image](https://i.imgur.com/TFhfpHo.png)
+![image](https://i.imgur.com/3QCMPig.png)
+![image](https://i.imgur.com/t3Ioz2p.png)
 ![image](https://i.imgur.com/jKLDQgx.png)
 ![image](https://i.imgur.com/JnN8tA3.png)
 ![image](https://i.imgur.com/xBtOIQR.png)
