@@ -9,7 +9,6 @@
 | Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
 | Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
-| Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) (Shapeless) | Works with all Smithing Templates, including the Netherite Upgrade Template
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
@@ -142,6 +141,14 @@ Examples:
 
 ![image](https://i.imgur.com/GYrkY2o.png)
 ![image](https://i.imgur.com/Stp0HOL.png)
+
+***
+
+## Tweaked Vanilla Recipes
+
+| Name | Recipe | Notes |
+| :--: | :--: | :--: |
+| Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) (Shapeless) | Works with all Smithing Templates, including the Netherite Upgrade Template
 
 ***
 
