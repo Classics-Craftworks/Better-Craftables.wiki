@@ -2,37 +2,41 @@
 
 ***
 
+## New Recipes
+
+| Name | Recipe | Notes |
+| :--: | :--: | :--: |
+| Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
+| Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
+| Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
+| Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) (Shapeless) | Works with all Smithing Templates, including the Netherite Upgrade Template
+| Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
+| Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
+| Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
+| Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
+| Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
+| Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
+| Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
+| Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
+| Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
+| Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
+| Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
+
+***
+
+## Alternative Recipes
+
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
 | Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes! Vanilla recipe still works.
 | Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | Diamonds and Iron Ingots can be swapped around. Vanilla recipe still works.
 | "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
-| Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
-| Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
-| Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
-| Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) (Shapeless) | Works with all Smithing Templates, including the Netherite Upgrade Template
-| Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | Vanilla recipe still works.
-| Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
-| Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
-| Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classic36-Media/Better-Craftables/issues/6)
-| Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
-| Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
-| Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
-| Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
-| "Red Sandstone Dyeing" | ![image](https://i.imgur.com/TLJkuoF.png) (Shapeless) | Combine any Red Sandstone block with Yellow Dye to craft its Sandstone variant.
-| "Redyeing" Recipes | ![image](https://i.imgur.com/00pp8O6.png) | See list below. From [Vanilla Tweaks](https://vanillatweaks.net/)
-| Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
-| "Sandstone Dyeing" | ![image](https://i.imgur.com/9vM3Ego.png) (Shapeless) | Combine any Sandstone block with Red Dye to craft its Red Sandstone variant. Based on [Vanilla Tweaks](https://vanillatweaks.net/).
-| Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
-| Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
 
-***
-
-**"Alternative Stone" Recipes**
+### "Alternative Stone" Recipes
 
 "Alternative Stones" refers to:
 
@@ -101,9 +105,7 @@ Examples:
 ![image](https://i.imgur.com/xBtOIQR.png)
 ![image](https://i.imgur.com/wTkRN53.png)
 
-***
-
-**"Alternative Stone Slab" Recipes**
+### "Alternative Stone Slab" Recipes
 
 "Alternative Stone Slabs" refers to:
 
@@ -143,7 +145,15 @@ Examples:
 
 ***
 
-**"Redyeing" Recipes**
+## Redyeing/Sandstone Dyeing Recipes
+
+| Name | Recipe | Notes |
+| :--: | :--: | :--: |
+| Red Sandstone Dyeing | ![image](https://i.imgur.com/TLJkuoF.png) (Shapeless) | Combine any Red Sandstone block with Yellow Dye to craft its Sandstone variant.
+| Redyeing Recipes | ![image](https://i.imgur.com/00pp8O6.png) | See list below. From [Vanilla Tweaks](https://vanillatweaks.net/)
+| Sandstone Dyeing | ![image](https://i.imgur.com/9vM3Ego.png) (Shapeless) | Combine any Sandstone block with Red Dye to craft its Red Sandstone variant. Based on [Vanilla Tweaks](https://vanillatweaks.net/).
+
+### "Redyeing" Recipes
 
 Dye almost any dyeable block to another colour, no matter which colour you have!
 
