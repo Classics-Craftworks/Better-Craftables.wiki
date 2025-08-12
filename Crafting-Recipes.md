@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v5.4.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.0.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -149,6 +149,14 @@ Examples:
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
 | Cheaper Smithing Template Duplication | ![image](https://i.imgur.com/Tz3DCZe.png) (Shapeless) | Works with all Smithing Templates, including the Netherite Upgrade Template
+
+Additionally, the following vanilla recipes are now shapeless:
+  - Arrow
+  - Bread
+  - Brush
+  - Paper
+  - Shulker Box
+  - Spyglass
 
 ***
 
