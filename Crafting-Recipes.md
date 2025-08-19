@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.0.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.0.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -11,6 +11,7 @@
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
+| Flint | ![image](https://i.imgur.com/OlDknru.png) | Suggestion - [#13](https://github.com/Classic36-Media/Better-Craftables/issues/13)
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
