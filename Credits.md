@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Craftables as of v5.3.0.
+A list of everyone who has contributed to Better Craftables as of v6.0.0-beta4.
 
 Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classic36-Media/Better-Craftables/issues/new/choose)
 
@@ -11,6 +11,7 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
    - Craftable Coral Blocks 2x2
    - Universal Dyeing
    - Sandstone Dyeing
+   - Powder to Glass
 
 ### Accepted Suggestions
 * HexedHero (GitHub)
@@ -21,3 +22,5 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
    - [Cheaper Name Tag recipe](https://github.com/Classic36-Media/Better-Craftables/issues/9)
 * danteragewolfington (Discord)
    - [Cheaper Bell recipe](https://github.com/Classic36-Media/Better-Craftables/issues/10)
+* TheDarkPanther (GitHub)
+   - [Flint recipe](https://github.com/Classic36-Media/Better-Craftables/issues/13)
