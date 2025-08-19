@@ -1,10 +1,11 @@
-**NOTE: This list is correct as of v5.4.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.0.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
 
 | Name | Recipe | Notes
 | :--: | :--: | :--: |
+| Concrete Powder -> Stained Glass | ![image](https://i.imgur.com/jmSqkjb.png) | Works with every colour. From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Raw Copper Block -> Copper Block | ![image](https://i.imgur.com/9PpdfXw.png) | Also works in a Blast Furnace
 | Raw Gold Block -> Gold Block | ![image](https://i.imgur.com/JEUqM8O.png) | Also works in a Blast Furnace
 | Raw Iron Block -> Iron Block | ![image](https://i.imgur.com/UhVkqND.png) | Also works in a Blast Furnace
