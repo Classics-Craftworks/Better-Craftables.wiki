@@ -5,10 +5,6 @@
 | 25w35a | [v6.0.0-beta6](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v6.0.0-beta6) |
 | 25w31a - 25w34b | [v6.0.0-beta5](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v6.0.0-beta5) |
 | **1.21.6 - 1.21.8** | [**v5.4.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.4.0) |
-| 1.21.8-rc1 | [v5.3.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.3.0-pre1) |
-| 1.21.6 - 1.21.7 | [v5.2.0](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.2.0) |
-| 1.21.7-rc1 - 1.21.7-rc2 | [v5.1.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.1.0-pre1) |
-| 1.21.6 | [v5.0.0](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.0.0) |
 | 25w20a - 1.21.6-rc1 | [v5.0.0-pre2](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.0.0-pre2) |
 | 25w15a - 25w19a | [v4.1.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v4.1.0-pre1) |
 | **1.21.5** | [**v4.1.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v4.1.0) |
