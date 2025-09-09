@@ -1,23 +1,45 @@
 ## 1.21
+
+### 1.21.9
 | Minecraft Version | Better Craftables Version |
 | :--: | :--: |
 | 25w36a - 25w37a | [v6.0.0-pre2](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v6.0.0-pre2) |
 | 25w35a | [v6.0.0-beta6](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v6.0.0-beta6) |
 | 25w31a - 25w34b | [v6.0.0-beta5](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v6.0.0-beta5) |
+
+### 1.21.6 - 1.21.8
+| Minecraft Version | Better Craftables Version |
+| :--: | :--: |
 | **1.21.6 - 1.21.8** | [**v5.4.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.4.0) |
 | 25w20a - 1.21.6-rc1 | [v5.0.0-pre2](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v5.0.0-pre2) |
 | 25w15a - 25w19a | [v4.1.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v4.1.0-pre1) |
+
+### 1.21.5
+| Minecraft Version | Better Craftables Version |
+| :--: | :--: |
 | **1.21.5** | [**v4.1.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v4.1.0) |
 | 1.21.5-pre2 - 1.21.5-rc2 | [v4.0.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v4.0.0-pre1) |
 | 25w10a - 1.21.5-pre1 | [v3.2.0-pre1](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.2.0-pre1) |
 | 25w06a - 25w09b | [v3.2.0-beta9](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.2.0-beta9) |
 | 25w02a - 25w05a | [v3.2.0-beta4](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.2.0-beta4) |
+
+### 1.21.4
+| Minecraft Version | Better Craftables Version |
+| :--: | :--: |
 | **1.21.4** | [**v3.1.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.1.0) |
 | 24w46a - 1.21.4-rc3 | [v3.1.0-beta5](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.1.0-beta5) |
 | 24w44a - 24w45a | [v3.1.0-beta3](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.1.0-beta3) |
+
+### 1.21.2 - 1.21.3
+| Minecraft Version | Better Craftables Version |
+| :--: | :--: |
 | **1.21.2 - 1.21.3** | [**v3.0.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v3.0.0) |
 | 24w39a - 1.21.2-rc2 | [v2.1.0-beta9](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v2.1.0-beta9) |
 | 24w33a - 24w38a | [v2.1.0-beta6](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v2.1.0-beta6) |
+
+### 1.21 - 1.21.1
+| Minecraft Version | Better Craftables Version |
+| :--: | :--: |
 | **1.21 - 1.21.1** | [**v2.0.0**](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v2.0.0) |
 | 1.21-pre3 - 1.21-rc1 | [v1.6.0-beta7](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta7) |
 | 24w21a - 1.21-pre2 | [v1.6.0-beta6](https://github.com/Classic36-Media/Better-Craftables/releases/tag/v1.6.0-beta6) |
