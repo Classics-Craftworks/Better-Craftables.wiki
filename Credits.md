@@ -1,6 +1,6 @@
 A list of everyone who has contributed to Better Craftables as of v6.0.0-beta4.
 
-Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classic36-Media/Better-Craftables/issues/new/choose)
+Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classics-Craftworks/Better-Craftables/issues/new/choose)
 
 ***
 
@@ -15,12 +15,12 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
 
 ### Accepted Suggestions
 * HexedHero (GitHub)
-   - [Cobweb recipe](https://github.com/Classic36-Media/Better-Craftables/issues/1)
+   - [Cobweb recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/1)
 * vgtom4 (GitHub)
-   - [Honey Bottle in Sticky Piston recipe](https://github.com/Classic36-Media/Better-Craftables/issues/6)
+   - [Honey Bottle in Sticky Piston recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/6)
 * Andre_601 (SpigotMC)
-   - [Cheaper Name Tag recipe](https://github.com/Classic36-Media/Better-Craftables/issues/9)
+   - [Cheaper Name Tag recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/9)
 * danteragewolfington (Discord)
-   - [Cheaper Bell recipe](https://github.com/Classic36-Media/Better-Craftables/issues/10)
+   - [Cheaper Bell recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/10)
 * TheDarkPanther (GitHub)
-   - [Flint recipe](https://github.com/Classic36-Media/Better-Craftables/issues/13)
+   - [Flint recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/13)
