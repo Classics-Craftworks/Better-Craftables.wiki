@@ -6,21 +6,21 @@
 
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
-| Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classic36-Media/Better-Craftables/issues/10)
+| Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classics-Craftworks/Better-Craftables/issues/10)
 | Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
-| Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classic36-Media/Better-Craftables/issues/1)
+| Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classics-Craftworks/Better-Craftables/issues/1)
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
-| Flint | ![image](https://i.imgur.com/OlDknru.png) | Suggestion - [#13](https://github.com/Classic36-Media/Better-Craftables/issues/13)
+| Flint | ![image](https://i.imgur.com/OlDknru.png) | Suggestion - [#13](https://github.com/Classics-Craftworks/Better-Craftables/issues/13)
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
-| Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
+| Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
-| Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classic36-Media/Better-Craftables/issues/9)
+| Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Craftables/issues/9)
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
-| Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
-| Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classic36-Media/Better-Unpackables).
+| Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
+| Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 
 ***
 
@@ -34,7 +34,7 @@
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
 | Copper Chain Hanging Signs | ![image](https://i.imgur.com/Q56YYwH.png) | Works with all variants & Iron Chains still work
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | Vanilla recipe still works.
-| Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classic36-Media/Better-Craftables/issues/6)
+| Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classics-Craftworks/Better-Craftables/issues/6)
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 
 ### "Alternative Stone" Recipes
