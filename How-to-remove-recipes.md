@@ -8,7 +8,8 @@ Are there recipes in Better Craftables that don’t interest you? No problem! Fo
 2. Open the extracted folder
 3. Open `data` folder
 4. Locate the recipe(s) you want to remove:
-   - `crafting` folder = new crafting recipes added by the pack
+   - `new_recipes` folder = new crafting recipes added by the pack
+   - `alternative_recipes` folder = alternative versions of vanilla crafting recipes added by the pack
    - `minecraft` folder = vanilla recipes that have been tweaked
    - `redyeing` folder = redyeing recipes for blocks such as Concrete or Terracotta
    - `sandstone_dyeing` folder = dyeing recipes for Sandstone and its many variants
@@ -23,7 +24,8 @@ Are there recipes in Better Craftables that don’t interest you? No problem! Fo
 2. Open the extracted folder
 3. Open `data` folder
 4. Locate the recipe(s) you want to remove:
-   - `crafting` folder = new crafting recipes added by the mod
+   - `new_recipes` folder = new crafting recipes added by the pack
+   - `alternative_recipes` folder = alternative versions of vanilla crafting recipes added by the pack
    - `minecraft` folder = vanilla recipes that have been tweaked
    - `redyeing` folder = redyeing recipes for blocks such as Concrete or Terracotta
    - `sandstone_dyeing` folder = dyeing recipes for Sandstone and its many variants
