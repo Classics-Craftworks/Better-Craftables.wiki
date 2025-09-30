@@ -3,6 +3,7 @@
 ### 1.21.9
 | Minecraft Version | Better Craftables Version |
 | :--: | :--: |
+| **1.21.9** | [**v6.0.0**](https://modrinth.com/datapack/better-craftables/version/v6.0.0) |
 | 1.21.9-pre2 - 1.21.9-rc1 | [v6.0.0-pre3](https://modrinth.com/datapack/better-craftables/version/v6.0.0-pre3) |
 | 25w36a - 1.21.9-pre1 | [v6.0.0-pre2](https://modrinth.com/datapack/better-craftables/version/v6.0.0-pre2) |
 | 25w35a | [v6.0.0-beta6](https://modrinth.com/datapack/better-craftables/version/v6.0.0-beta6) |
