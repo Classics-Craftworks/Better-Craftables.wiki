@@ -1,5 +1,74 @@
 Are there recipes in Better Craftables that don’t interest you? No problem! Follow these steps to tailor Better Craftables to your needs.
 
+# Method 1 - Filter Data Pack
+
+**1. Create a folder** 
+   1. Create a new folder in your Minecraft world's `datapacks` folder or modpack project.
+   Example: `/datapacks/disable_recipes/`
+
+**2. Create a `pack.mcmeta` file**
+   1. Inside your new datapack folder, create a file called `pack.mcmeta`
+   2. Open it with a text editor (Notepad++, VS Code, etc.)
+
+**3. Write the `pack.mcmeta` content**
+   1. Copy/paste the following structure and adjust it to your needs
+
+```
+{
+  "pack": {
+    "min_format": 88,
+    "max_format": 88,
+    "description": "Disable Recipes"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "new_recipes",
+        "path": "recipe/bell.json"
+      },
+      {
+        "namespace": "alternative_recipes",
+        "path": "recipe/alt_bow.json"
+      }
+    ]
+  }
+}
+```
+
+`"namespace"` = the namespace where the recipe is registered. In the case of Better Craftables, these are:
+- `alternative_recipes`
+- `minecraft`
+- `new_recipes`
+- `redyeing`
+- `sandstone_dyeing`
+- `smelting`
+
+`"path"` = the exact path to the recipe file inside that namespace.
+
+**4. (Optional) Add more recipes**
+   1. To disable more recipes, just add more blocks inside the "block" list.
+
+Example format for each entry:
+
+```
+{
+  "namespace": "new_recipes",
+  "path": "recipe/recipe_name.json"
+}
+```
+
+**5. Create the data pack**
+   1. Select the `pack.mcmeta` file
+   2. Compress it into a `.zip` file using a program such as WinRAR or 7-Zip
+
+**6. Load the data pack**
+   1. Move the `.zip` file you just created into your world's `datapacks` folder
+   2. Run `/reload` in-game or restart the world/server
+   3. The unwanted recipes should now be gone!
+
+
+# Method 2 - File Modifiction (not recommended)
+
 **Please keep in mind that support will not be provided to those who modify the pack.**
 
 ## Data Pack
