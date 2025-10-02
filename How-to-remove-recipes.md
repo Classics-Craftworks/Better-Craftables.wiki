@@ -3,7 +3,7 @@ Are there recipes in Better Craftables that don’t interest you? No problem! Fo
 # Method 1 - Filter Data Pack
 
 **1. Create a folder** 
-   1. Create a new folder in your Minecraft world's `datapacks` folder or modpack project.
+   1. Create a new folder in your Minecraft world's `datapacks` folder.
    Example: `/datapacks/disable_recipes/`
 
 **2. Create a `pack.mcmeta` file**
