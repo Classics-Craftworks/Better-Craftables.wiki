@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.0.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.1.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -32,6 +32,7 @@
 | Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | Diamonds and Iron Ingots can be swapped around. Vanilla recipe still works.
 | "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
+| Barrel Hopper | ![image](https://i.postimg.cc/brhBgZyX/SCR-20251007-obsh.png) | Chests still work!
 | Copper Chain Hanging Signs | ![image](https://i.imgur.com/Q56YYwH.png) | Works with all variants & Iron Chains still work
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | Vanilla recipe still works.
 | Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classics-Craftworks/Better-Craftables/issues/6)
