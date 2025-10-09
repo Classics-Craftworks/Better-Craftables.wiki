@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.1.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -95,6 +95,7 @@ The above blocks can be used in the following recipes and can be used interchang
 * Stone Hoe
 * Stone Pickaxe
 * Stone Shovel
+* Stone Spear
 * Stone Sword
 * Stonecutter
 
