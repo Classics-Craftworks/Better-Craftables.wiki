@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.1.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.1.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -6,6 +6,7 @@
 
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
+| All-in-One Minecarts | ![image](https://i.postimg.cc/c4W3vY9V/SCR-20251012-lnhs.png) | Works with Chests, Furnaces, Hoppers and TNT
 | Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classics-Craftworks/Better-Craftables/issues/10)
 | Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
