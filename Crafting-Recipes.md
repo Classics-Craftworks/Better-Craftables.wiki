@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.1.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.1.0-beta4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -10,6 +10,7 @@
 | Bell | ![image](https://i.imgur.com/l9DKQqn.png) | Suggestion - [#10](https://github.com/Classics-Craftworks/Better-Craftables/issues/10)
 | Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
+| Campfire to Soul Campfire | ![image](https://i.postimg.cc/HkDpqPvC/SCR-20251019-oozp.png) (Shapeless) | Works with either Soul Sand or Soul Soil
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classics-Craftworks/Better-Craftables/issues/1)
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
 | Flint | ![image](https://i.imgur.com/OlDknru.png) | Suggestion - [#13](https://github.com/Classics-Craftworks/Better-Craftables/issues/13)
@@ -22,6 +23,8 @@
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
 | Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
+| Torch to Copper Torch | ![image](https://i.postimg.cc/t4QXKmvj/SCR-20251019-oovj.png) (Shapeless) | -
+| Torch to Soul Torch | ![image](https://i.postimg.cc/wj86Cb4z/SCR-20251019-oots.png) (Shapeless) | Works with either Soul Sand or Soul Soil
 
 ***
 
@@ -30,6 +33,7 @@
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
 | Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes! Vanilla recipe still works.
+| Alternative Jack o'Lantern Torches | ![image](https://i.postimg.cc/3x5KsbfK/SCR-20251019-oodo.png) (Shapeless) | Works with regular, Soul, Copper and Redstone Torches.
 | Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | Diamonds and Iron Ingots can be swapped around. Vanilla recipe still works.
 | "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
@@ -159,6 +163,7 @@ Additionally, the following vanilla recipes are now shapeless:
   - Arrow
   - Bread
   - Brush
+  - Jack o'Lantern
   - Paper
   - Shulker Box
   - Spyglass
