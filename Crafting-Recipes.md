@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.1.0-beta5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.1.0-beta6. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -39,8 +39,10 @@
 | "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
 | Barrel Hopper | ![image](https://i.postimg.cc/brhBgZyX/SCR-20251007-obsh.png) | Chests still work!
+| Brown Dye from Blue, Yellow & Red | ![image](https://i.postimg.cc/qvJV8w4p/SCR-20251102-ojsj.png) (Shapeless) | Cocoa Beans still work. (By [PhoenixSC](https://youtu.be/05uLclRxLpU))
 | Copper Chain Hanging Signs | ![image](https://i.imgur.com/Q56YYwH.png) | Works with all variants & Iron Chains still work
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | Vanilla recipe still works.
+| Green Dye from Blue & Yellow | ![image](https://i.postimg.cc/Dyd3JHkm/SCR-20251102-ojqd.png) (Shapeless) | Cacti still works. (By [PhoenixSC](https://youtu.be/05uLclRxLpU))
 | Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classics-Craftworks/Better-Craftables/issues/6)
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 
