@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.1.0-beta6. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v6.1.0-beta7. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -13,6 +13,7 @@
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
 | Campfire to Soul Campfire | ![image](https://i.postimg.cc/HkDpqPvC/SCR-20251019-oozp.png) (Shapeless) | Works with either Soul Sand or Soul Soil
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classics-Craftworks/Better-Craftables/issues/1)
+| Copper Horse Armor | ![image](https://i.postimg.cc/j22yfLBw/SCR-20251108-rjpy.png) | As the weakest Horse Armor (besides Leather), Copper will be the only one added to Better Craftables
 | Coral Blocks | ![image](https://i.imgur.com/Incq7Ng.png) | Each type of Coral Block can be crafted using their respective Fans and/or Tubes (From [Vanilla Tweaks](https://vanillatweaks.net/))
 | Flint | ![image](https://i.imgur.com/OlDknru.png) | Suggestion - [#13](https://github.com/Classics-Craftworks/Better-Craftables/issues/13)
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
