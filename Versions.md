@@ -3,7 +3,7 @@
 ### 1.21.9 - 1.21.10+
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 1.21.9 - 25w46a | [v6.1.0-beta7](https://modrinth.com/datapack/better-craftables/version/v6.1.0-beta7) | N/A |
+| 1.21.9 - 25w46a | [v6.1.0-beta8](https://modrinth.com/datapack/better-craftables/version/v6.1.0-beta8) | N/A |
 | **1.21.9 - 1.21.10** | [**v6.0.0**](https://modrinth.com/datapack/better-craftables/version/v6.0.0) | [**v6.0.1+mod**](https://modrinth.com/datapack/better-craftables/version/v6.0.1+mod) |
 | 1.21.9-pre2 - 1.21.9-rc1 | [v6.0.0-pre3](https://modrinth.com/datapack/better-craftables/version/v6.0.0-pre3) | N/A |
 | 25w36a - 1.21.9-pre1 | [v6.0.0-pre2](https://modrinth.com/datapack/better-craftables/version/v6.0.0-pre2) | N/A |
