@@ -39,6 +39,7 @@ Are there recipes in Better Craftables that don’t interest you? No problem! Fo
 - `alternative_recipes`
 - `minecraft`
 - `new_recipes`
+- `pottery_sherd_dupe` (v6.3.0-beta2+)
 - `redyeing`
 - `sandstone_dyeing`
 - `smelting`
