@@ -17,7 +17,7 @@ Are there recipes in Better Craftables that don’t interest you? No problem! Fo
 {
   "pack": {
     "min_format": 88,
-    "max_format": 88,
+    "max_format": 95,
     "description": "Disable Recipes"
   },
   "filter": {
