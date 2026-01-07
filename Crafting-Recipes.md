@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v6.3.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.0.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -20,7 +20,6 @@
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
-| Name Tag | ![image](https://i.imgur.com/p43FYIN.png) | Suggestion - [#9](https://github.com/Classics-Craftworks/Better-Craftables/issues/9)
 | Pottery Sherd Duplication | ![image](https://i.postimg.cc/jqnNVXmq/SCR-20260101-spir2.png) (Shapeless) | Works with all 23 Pottery Sherds
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
