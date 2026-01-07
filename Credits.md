@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Craftables as of v6.2.0.
+A list of everyone who has contributed to Better Craftables as of v7.0.0-beta1.
 
 Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classics-Craftworks/Better-Craftables/issues/new/choose)
 
@@ -21,8 +21,6 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
    - [Cobweb recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/1)
 * vgtom4 (GitHub)
    - [Honey Bottle in Sticky Piston recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/6)
-* Andre_601 (SpigotMC)
-   - [Cheaper Name Tag recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/9)
 * danteragewolfington (Discord)
    - [Cheaper Bell recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/10)
 * TheDarkPanther (GitHub)
