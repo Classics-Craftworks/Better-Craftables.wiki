@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.0.0-beta1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.0.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -168,6 +168,7 @@ Additionally, the following vanilla recipes are now shapeless:
   - Bread
   - Brush
   - Jack o'Lantern
+  - Name Tag
   - Paper
   - Shulker Box
   - Spyglass
