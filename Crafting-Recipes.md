@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.0.0-beta2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.0.0-beta3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -23,6 +23,7 @@
 | Pottery Sherd Duplication | ![image](https://i.postimg.cc/jqnNVXmq/SCR-20260101-spir2.png) (Shapeless) | Works with all 23 Pottery Sherds
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
+| Soul Soil | ![image](https://i.postimg.cc/fTLnwPcT/SCR-20260118-ohab.png) | -
 | Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Torch to Copper Torch | ![image](https://i.postimg.cc/t4QXKmvj/SCR-20251019-oovj.png) (Shapeless) | -
