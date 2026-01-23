@@ -3,15 +3,15 @@
 ### 26.1
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 26.1-snap-2 - 26.1-snap-4 | [v7.0.0-beta3](https://modrinth.com/datapack/better-craftables/version/v7.0.0-beta3) | N/A |
-| 26.1-snapshot-1 | [v6.3.0](https://modrinth.com/datapack/better-craftables/version/v6.3.0) | N/A |
+| 26.1-snap-2 - 26.1-snap-4 | [v7.0.0-beta4](https://modrinth.com/datapack/better-craftables/version/v7.0.0-beta4) | N/A |
+| 26.1-snapshot-1 | [v6.3.1](https://modrinth.com/datapack/better-craftables/version/v6.3.1) | N/A |
 
 ## 1.21
 
 ### 1.21.9 - 1.21.11
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| **1.21.9 - 1.21.11** | [**v6.3.0**](https://modrinth.com/datapack/better-craftables/version/v6.3.0) | [**v6.3.0+mod**](https://modrinth.com/datapack/better-craftables/version/v6.3.0+mod) |
+| **1.21.9 - 1.21.11** | [**v6.3.1**](https://modrinth.com/datapack/better-craftables/version/v6.3.1) | [**v6.3.1+mod**](https://modrinth.com/datapack/better-craftables/version/v6.3.1+mod) |
 | 1.21.9-pre2 - 1.21.9-rc1 | [v6.0.0-pre3](https://modrinth.com/datapack/better-craftables/version/v6.0.0-pre3) | N/A |
 | 25w36a - 1.21.9-pre1 | [v6.0.0-pre2](https://modrinth.com/datapack/better-craftables/version/v6.0.0-pre2) | N/A |
 | 25w35a | [v6.0.0-beta6](https://modrinth.com/datapack/better-craftables/version/v6.0.0-beta6) | N/A |
