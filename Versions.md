@@ -1,5 +1,10 @@
 ## 2026
 
+### 26.2
+| Minecraft Version | Data Pack Version | Mod Version |
+| :--: | :--: | :--: |
+| 26.2-snapshot-1 | [v6.3.1](https://modrinth.com/datapack/better-craftables/version/v7.1.0-beta.1) | N/A |
+
 ### 26.1 - 26.1.1
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
