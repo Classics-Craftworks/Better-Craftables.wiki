@@ -2,7 +2,7 @@
 
 ***
 
-## New Recipes
+## New Crafting Recipes
 
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
@@ -24,13 +24,21 @@
 | Pottery Sherd Duplication | ![image](https://i.postimg.cc/jqnNVXmq/SCR-20260101-spir2.png) (Shapeless) | Works with all 23 Pottery Sherds
 | Red Mushroom Block | ![image](https://i.imgur.com/q8UCJw1.png) | -
 | Rooted Dirt | ![image](https://i.imgur.com/JUgif6c.png) (Shapeless) | -
-| Sapling to Dead Bush | ![image](https://i.postimg.cc/4dQLxvVy/SCR-20260426-mhqy.png) | Works with all Saplings
 | Soul Sand | ![image](https://i.postimg.cc/7hPmRmM7/SCR-20260406-mbma.png) | -
 | Soul Soil | ![image](https://i.postimg.cc/fTLnwPcT/SCR-20260118-ohab.png) | -
 | Tall Dry Grass | ![image](https://i.imgur.com/1wFU90w.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Tall Grass | ![image](https://i.imgur.com/zUGpRnm.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Torch to Copper Torch | ![image](https://i.postimg.cc/t4QXKmvj/SCR-20251019-oovj.png) (Shapeless) | -
 | Torch to Soul Torch | ![image](https://i.postimg.cc/wj86Cb4z/SCR-20251019-oots.png) (Shapeless) | Works with either Soul Sand or Soul Soil
+
+***
+
+## New Smelting Recipes
+
+| Name | Recipe | Notes |
+| :--: | :--: | :--: |
+| Sapling to Dead Bush | ![image](https://i.postimg.cc/4dQLxvVy/SCR-20260426-mhqy.png) | Works with all Saplings
+| Raw Ores to Blocks | [img missing] | Works with Raw Copper, Iron and Gold Blocks, and works in a Blast Furnace too
 
 ***
 
