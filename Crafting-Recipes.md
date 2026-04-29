@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.1.0-beta.5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.1.0-beta.6. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -37,7 +37,7 @@
 
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
-| Sapling to Dead Bush | ![image](https://i.postimg.cc/4dQLxvVy/SCR-20260426-mhqy.png) | Works with all Saplings
+| Sapling to Dead Bush | ![image](https://i.postimg.cc/4dQLxvVy/SCR-20260426-mhqy.png) | Works with all Saplings, including Azalea, Flowering Azalea and Mangrove Propagules
 | Raw Ores to Blocks | [img missing] | Works with Raw Copper, Iron and Gold Blocks, and works in a Blast Furnace too
 
 ***
