@@ -38,7 +38,7 @@
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
 | Sapling to Dead Bush | ![image](https://i.postimg.cc/4dQLxvVy/SCR-20260426-mhqy.png) | Works with all Saplings, including Azalea, Flowering Azalea and Mangrove Propagules
-| Raw Ores to Blocks | [img missing] | Works with Raw Copper, Iron and Gold Blocks, and works in a Blast Furnace too
+| Raw Ores to Blocks | ![image](https://i.postimg.cc/63Z4kKhx/raw.png) | Works with Raw Copper, Iron and Gold Blocks, and works in a Blast Furnace too
 
 ***
 
