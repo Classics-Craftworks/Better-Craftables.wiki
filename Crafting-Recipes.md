@@ -33,15 +33,6 @@
 
 ***
 
-## New Smelting Recipes
-
-| Name | Recipe | Notes |
-| :--: | :--: | :--: |
-| Sapling to Dead Bush | ![image](https://i.postimg.cc/4dQLxvVy/SCR-20260426-mhqy.png) | Works with all Saplings, including Azalea, Flowering Azalea and Mangrove Propagules
-| Raw Ore Blocks to Regular Ore Blocks | ![image](https://i.postimg.cc/63Z4kKhx/raw.png) | Works with Raw Copper, Iron and Gold Blocks, and works in a Blast Furnace too
-
-***
-
 ## Alternative Recipes
 
 | Name | Recipe | Notes |
