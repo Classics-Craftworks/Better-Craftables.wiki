@@ -2,24 +2,21 @@ Welcome to the Better Craftables wiki!
 
 ## Recipes
 
-Here you can find a list of all recipes provided by the data pack & mod.
+Better Craftables adds over 40 crafting recipes to the game. A list of all recipes can be found [here](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Crafting-Recipes).
 
-* [Crafting Recipes](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Crafting-Recipes)
-* [Smelting Recipes](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Smelting-Recipes)
+Additionally, there are over 5 new smelting recipes, which can be found [here](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Smelting-Recipes).
 
-Are there recipes in Better Craftables that don’t interest you? No problem! Follow [these steps](https://github.com/Classics-Craftworks/Better-Craftables/wiki/How-to-remove-recipes) to tailor Better Craftables to your needs.
+Are there recipes in Better Craftables that don't interest you? No problem! Follow [these steps](https://github.com/Classics-Craftworks/Better-Craftables/wiki/How-to-remove-recipes) to tailor Better Craftables to your needs.
 
 ## Versions
 
-Here you can find a list of all previous versions of the data pack & mod.
+Better Craftables has versions for most Minecraft releases going back to Minecraft 1.19. A list of these older versions can be found [here](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Versions).
 
-* [Versions](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Versions)
+Please note that older versions will not have every recipe you see in more recent releases, and support will not be provided for these versions.
 
-## Credits & Contributors
+## Contributions
 
-Here you can find a list of everyone who has contributed to Better Craftables.
-
-* [Credits](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Credits)
+Various recipes were suggested by users, or taken from other data packs. [A full list of contributors can be found here](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Credits).
 
 ***
 
