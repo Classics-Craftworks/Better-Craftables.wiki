@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.1.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.2.0-beta.1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -39,16 +39,25 @@
 | :--: | :--: | :--: |
 | Alternative Bow | ![image](https://i.imgur.com/YNNiauM.png) | Never learn from your mistakes! Vanilla recipe still works.
 | Alternative Jack o'Lantern Torches | ![image](https://i.postimg.cc/3x5KsbfK/SCR-20251019-oodo.png) (Shapeless) | Works with regular, Soul, Copper and Redstone Torches.
+| Alternative Map | ![image](https://i.postimg.cc/fyyd5K8v/SCR-20260617-qpmw.png) | Vanilla recipe still works.
 | Alternative Recovery Compass | ![image](https://i.imgur.com/oKqQLV5.png) | Diamonds and Iron Ingots can be swapped around. Vanilla recipe still works.
 | "Alternative Stones" | ![image](https://i.imgur.com/vTvf3ff.png) | See list below.
 | "Alternative Stone Slabs" | ![image](https://i.imgur.com/GYrkY2o.png) | See list below.
-| Barrel Hopper | ![image](https://i.postimg.cc/brhBgZyX/SCR-20251007-obsh.png) | Chests still work!
+| Barrel Hopper | ![image](https://i.postimg.cc/brhBgZyX/SCR-20251007-obsh.png) | Chests still work.
+| Black Dye from Charcoal | ![image](https://i.postimg.cc/PrGZ1mmY/SCR-20260617-qqsr.png) | Other methods of obtaining Black Dye still work. Suggestion - [#17](https://github.com/Classics-Craftworks/Better-Craftables/issues/17)
+| Black Dye from Coal | ![image](https://i.postimg.cc/sDFS5ppp/SCR-20260617-qqrl.png) | Other methods of obtaining Black Dye still work.
 | Brown Dye from Blue, Yellow & Red | ![image](https://i.postimg.cc/qvJV8w4p/SCR-20251102-ojsj.png) (Shapeless) | Cocoa Beans still work. (By [PhoenixSC](https://youtu.be/05uLclRxLpU))
+| Brown Dye from Orange & Black | ![image](https://i.postimg.cc/8kfMFyr4/SCR-20260617-qrbi.png) (Shapeless) | Cocoa Beans still work.
 | Copper Chain Hanging Signs | ![image](https://i.imgur.com/Q56YYwH.png) | Works with all variants & Iron Chains still work
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | Vanilla recipe still works.
 | Green Dye from Blue & Yellow | ![image](https://i.postimg.cc/Dyd3JHkm/SCR-20251102-ojqd.png) (Shapeless) | Cacti still works. (By [PhoenixSC](https://youtu.be/05uLclRxLpU))
+| Green Dye from Lime & Black | ![image](https://i.postimg.cc/44HVK8h1/SCR-20260617-qrcy.png) (Shapeless) | Cacti still works.
 | Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classics-Craftworks/Better-Craftables/issues/6)
+| Orange Dye from Carrots | ![image](https://i.postimg.cc/TY8mnrrn/SCR-20260617-qqul.png) | Other methods of obtaining Orange Dye still work. Suggestion - [#17](https://github.com/Classics-Craftworks/Better-Craftables/issues/17)
+| Pink Dye from Spore Blossom | ![image](https://i.postimg.cc/Vs0nS7b4/SCR-20260617-qqxo.png) | Other methods of obtaining Pink Dye still work.
+| Purple Dye from Chorus Fruit | ![image](https://i.postimg.cc/2jLhqHB0/SCR-20260617-qqzi.png) | Other methods of obtaining Purple Dye still work.
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
+| Red Dye from Redstone | ![image](https://i.postimg.cc/fWSm3H0B/SCR-20260617-qqvx.png) | Other methods of obtaining Red Dye still work.
 
 ### "Alternative Stone" Recipes
 
