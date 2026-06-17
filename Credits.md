@@ -1,6 +1,6 @@
-A list of everyone who has contributed to Better Craftables as of v7.1.0.
+A list of everyone who has contributed to Better Craftables as of v7.2.0-beta.1.
 
-Have your own ideas to improve Better Craftables? [Let us know!](https://github.com/Classics-Craftworks/Better-Craftables/issues/new/choose)
+Have your own ideas to improve Better Craftables? [Let us know](https://github.com/Classics-Craftworks/Better-Craftables/issues/new/choose)!
 
 ***
 
@@ -25,3 +25,6 @@ Have your own ideas to improve Better Craftables? [Let us know!](https://github.
    - [Cheaper Bell recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/10)
 * TheDarkPanther (GitHub)
    - [Flint recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/13)
+* Rufubi (GitHub)
+   - [Alternative Dyes: Charcoal -> Black Dye & Carrot -> Orange Dye](https://github.com/Classics-Craftworks/Better-Craftables/issues/17)
+   - [Alternative/cheaper Map recipe](https://github.com/Classics-Craftworks/Better-Craftables/issues/18)
