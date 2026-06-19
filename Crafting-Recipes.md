@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.2.0-beta.1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.2.0-beta.2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -55,7 +55,7 @@
 | Honey Bottle Sticky Piston | ![image](https://i.imgur.com/BgnKY7f.png) | Slimeballs still work! Suggestion - [#6](https://github.com/Classics-Craftworks/Better-Craftables/issues/6)
 | Orange Dye from Carrots | ![image](https://i.postimg.cc/TY8mnrrn/SCR-20260617-qqul.png) | Other methods of obtaining Orange Dye still work. Suggestion - [#17](https://github.com/Classics-Craftworks/Better-Craftables/issues/17)
 | Pink Dye from Spore Blossom | ![image](https://i.postimg.cc/Vs0nS7b4/SCR-20260617-qqxo.png) | Other methods of obtaining Pink Dye still work.
-| Purple Dye from Chorus Fruit | ![image](https://i.postimg.cc/2jLhqHB0/SCR-20260617-qqzi.png) | Other methods of obtaining Purple Dye still work.
+| Purple Dye from Chorus Fruit | ![image](https://i.postimg.cc/2jLhqHB0/SCR-20260617-qqzi.png) | Also works with Popped Chorus Fruit. Other methods of obtaining Purple Dye still work.
 | Rabbit Hide Bundle | ![image](https://i.imgur.com/Pd0Wt22.png) | Leather still works!
 | Red Dye from Redstone | ![image](https://i.postimg.cc/fWSm3H0B/SCR-20260617-qqvx.png) | Other methods of obtaining Red Dye still work.
 
