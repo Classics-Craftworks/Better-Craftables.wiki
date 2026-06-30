@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.3.0-beta.1. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.3.0-beta.2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -187,10 +187,13 @@ Additionally, the following vanilla recipes are now shapeless:
 
 ***
 
-## Redyeing/Sandstone Dyeing Recipes
+## Dyeing Recipes
 
 | Name | Recipe | Notes |
 | :--: | :--: | :--: |
+| Oak -> Pale Oak Leaves | ![image](https://i.postimg.cc/rmYtsPp4/SCR-20260628-pieh.png) (Shapeless) | -
+| Pale Oak -> Oak Leaves | ![image](https://i.postimg.cc/gJB6jT0R/SCR-20260628-pihd.png) (Shapeless) | -
+| Poplar Leaf Dyeing | ![image](https://i.postimg.cc/xCFb84db/SCR-20260628-pikm.png) (Shapeless) | Create any Poplar Leaf colour with its dye colour!
 | Red Sandstone Dyeing | ![image](https://i.imgur.com/TLJkuoF.png) (Shapeless) | Combine any Red Sandstone block with Yellow Dye to craft its Sandstone variant.
 | Redyeing Recipes | ![image](https://i.imgur.com/00pp8O6.png) | See list below. From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Sandstone Dyeing | ![image](https://i.imgur.com/9vM3Ego.png) (Shapeless) | Combine any Sandstone block with Red Dye to craft its Red Sandstone variant. Based on [Vanilla Tweaks](https://vanillatweaks.net/).
