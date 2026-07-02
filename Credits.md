@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Better Craftables as of v7.2.0.
+A list of everyone who has contributed to Better Craftables as of v7.3.0-beta.3.
 
 Have your own ideas to improve Better Craftables? [Let us know](https://github.com/Classics-Craftworks/Better-Craftables/issues/new/choose)!
 
@@ -15,6 +15,8 @@ Have your own ideas to improve Better Craftables? [Let us know](https://github.c
 * [PhoenixSC](https://youtu.be/05uLclRxLpU)
    - Green Dye from Blue & Yellow Dyes
    - Brown Dye from Blue, Yellow & Red Dyes
+* [Etho](https://youtu.be/j5jhOZvm5Vo?&t=282)
+    * Netherrack + Sulfur = Cinnabar
 
 ### Accepted Suggestions
 * HexedHero (GitHub)
