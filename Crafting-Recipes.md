@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.3.0-beta.2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v7.3.0-beta.3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -12,6 +12,7 @@
 | Brown Mushroom Block | ![image](https://i.imgur.com/HZt62dW.png) | -
 | Calcite | ![image](https://i.imgur.com/ew3Jb7k.png) | -
 | Campfire to Soul Campfire | ![image](https://i.postimg.cc/HkDpqPvC/SCR-20251019-oozp.png) (Shapeless) | Works with either Soul Sand or Soul Soil
+| Cinnabar | ![image](https://i.postimg.cc/MpD3ZL8Q/SCR-20260702-iwza.png) | Suggested by [Etho](https://youtu.be/j5jhOZvm5Vo?&t=282)
 | Cobweb | ![image](https://i.imgur.com/B1CIStT.png) | Suggestion - [#1](https://github.com/Classics-Craftworks/Better-Craftables/issues/1)
 | Copper Horse Armor | ![image](https://i.postimg.cc/nr7cdXzw/SCR-20251111-pjnr.png) | As the weakest Horse Armor (besides Leather), Copper will be the only one added to Better Craftables. All wool colours work.
 | Copper Nautilus Armor | ![image](https://i.postimg.cc/gJsxgyLb/SCR-20260126-ttvl.png) | As the weakest Nautilus Armor, Copper will be the only one added to Better Craftables.
