@@ -3,7 +3,8 @@
 ### 26.3
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 26.6-snap-1 - 26.3-snap-3 | [v7.3.0-beta.5](https://modrinth.com/datapack/better-craftables/version/v7.3.0-beta.5) | N/A |
+| 26.3-snap-4 | [v8.0.0-beta.1](https://modrinth.com/datapack/better-craftables/version/v8.0.0-beta.1) | N/A |
+| 26.3-snap-1 - 26.3-snap-3 | [v7.3.0-beta.5](https://modrinth.com/datapack/better-craftables/version/v7.3.0-beta.5) | N/A |
 
 ### 26.1 - 26.2
 | Minecraft Version | Data Pack Version | Mod Version |
