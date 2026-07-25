@@ -2,7 +2,7 @@ Welcome to the Better Craftables wiki!
 
 ## Recipes
 
-Better Craftables adds over 40 crafting recipes to the game. A list of all recipes can be found [here](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Crafting-Recipes).
+Better Craftables adds over 300 crafting recipes to the game. A list of all recipes can be found [here](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Crafting-Recipes).
 
 Additionally, there are over 5 new smelting recipes, which can be found [here](https://github.com/Classics-Craftworks/Better-Craftables/wiki/Smelting-Recipes).
 
