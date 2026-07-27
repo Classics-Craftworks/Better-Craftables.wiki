@@ -9,8 +9,7 @@
 ### 26.1 - 26.2
 | Minecraft Version | Data Pack Version | Mod Version |
 | :--: | :--: | :--: |
-| 26.1 - 26.2 | [v7.4.0-pre.1](https://modrinth.com/datapack/better-craftables/version/v7.4.0-pre.1) | Coming Soon |
-| **26.1 - 26.2** | [**v7.3.0**](https://modrinth.com/datapack/better-craftables/version/v7.3.0) | [**v7.3.0+mod**](https://modrinth.com/datapack/better-craftables/version/v7.3.0+mod) |
+| **26.1 - 26.2** | [**v7.4.0**](https://modrinth.com/datapack/better-craftables/version/v7.4.0) | [**v7.4.0+mod**](https://modrinth.com/datapack/better-craftables/version/v7.4.0+mod) |
 | 26.1-pre-1 - 26.1-rc-3 | [v7.0.0-pre3](https://modrinth.com/datapack/better-craftables/version/v7.0.0-pre3) | N/A |
 | 26.1-snapshot-11 | [v7.0.0-pre2](https://modrinth.com/datapack/better-craftables/version/v7.0.0-pre2) | N/A |
 | 26.1-snap-6 - 26.1-snap-10 | [v7.0.0-pre1](https://modrinth.com/datapack/better-craftables/version/v7.0.0-pre1) | N/A |
