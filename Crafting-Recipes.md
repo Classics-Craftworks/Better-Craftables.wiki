@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v7.3.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v8.0.0-beta.5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -215,6 +215,8 @@ Dye almost any dyeable block to another colour, no matter which colour you have!
 * Candles
 * Concrete Powder
 * Concrete
+* Concrete Slabs
+* Concrete Stairs
 * Glazed Terracotta
 * Stained Glass Panes
 * Stained Glass
@@ -227,3 +229,6 @@ Examples:
 
 ![image](https://i.imgur.com/nr6qe12.png)
 ![image](https://i.imgur.com/2Xsvm0c.png)
+
+![image](https://i.postimg.cc/8zHHshYD/SCR-20260804-nsns.png)
+![image](https://i.postimg.cc/P544Nm7G/SCR-20260804-nsvf.png)
