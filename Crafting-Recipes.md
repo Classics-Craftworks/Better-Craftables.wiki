@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v8.0.0-beta.5. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v8.0.0-beta.6. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -49,6 +49,7 @@
 | Black Dye from Coal | ![image](https://i.postimg.cc/sDFS5ppp/SCR-20260617-qqrl.png) | Other methods of obtaining Black Dye still work.
 | Brown Dye from Blue, Yellow & Red | ![image](https://i.postimg.cc/qvJV8w4p/SCR-20251102-ojsj.png) (Shapeless) | Cocoa Beans still work. (By [PhoenixSC](https://youtu.be/05uLclRxLpU))
 | Brown Dye from Orange & Black | ![image](https://i.postimg.cc/8kfMFyr4/SCR-20260617-qrbi.png) (Shapeless) | Cocoa Beans still work.
+| Brown Dye from Shelf Mushrooms | ![image](https://i.postimg.cc/J0dgH44W/SCR-20260807-ofmy.png) (Shapeless) | Cocoa Beans still work.
 | Copper Chain Hanging Signs | ![image](https://i.imgur.com/Q56YYwH.png) | Works with all variants & Iron Chains still work
 | Copper Powered Rails | ![image](https://i.imgur.com/JBZct57.png) | Vanilla recipe still works.
 | Green Dye from Blue & Yellow | ![image](https://i.postimg.cc/Dyd3JHkm/SCR-20251102-ojqd.png) (Shapeless) | Cacti still works. (By [PhoenixSC](https://youtu.be/05uLclRxLpU))
