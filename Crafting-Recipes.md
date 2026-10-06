@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v8.0.0. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v8.1.0-beta.2. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -20,6 +20,9 @@
 | Flint | ![image](https://i.imgur.com/OlDknru.png) | Suggestion - [#13](https://github.com/Classics-Craftworks/Better-Craftables/issues/13)
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
+| Ice Balls -> Packed Ice | ![image](https://i.postimg.cc/tTLsYP3G/SCR-20261006-pgdf.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
+| Ice Crystals -> Ice | ![image](https://i.postimg.cc/DyR2rFHs/SCR-20261006-ozxg.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
+| Icicles -> Ice | ![image](https://i.postimg.cc/MKgW7xNy/SCR-20261006-ozsd.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
 | Pottery Sherd Duplication | ![image](https://i.postimg.cc/jqnNVXmq/SCR-20260101-spir2.png) (Shapeless) | Works with all 23 Pottery Sherds
