@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v8.1.0-beta.3. Earlier versions will not have all of these recipes, or the recipes may have changed.**
+**NOTE: This list is correct as of v8.1.0-beta.4. Earlier versions will not have all of these recipes, or the recipes may have changed.**
 
 ***
 
@@ -21,7 +21,7 @@
 | Gilded Blackstone | ![image](https://i.imgur.com/XkIczaQ.png) | -
 | Gravel | ![image](https://i.imgur.com/A7IOGfp.png) | From [Vanilla Tweaks](https://vanillatweaks.net/)
 | Ice Balls -> Packed Ice | ![image](https://i.postimg.cc/tTLsYP3G/SCR-20261006-pgdf.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
-| Ice Crystals -> Ice | ![image](https://i.postimg.cc/V6DW6xKb/SCR-20261013-nuvo.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
+| Ice Crystals -> Ice | ![image](https://i.postimg.cc/tCZ0KCfz/SCR-20261018-kvqx.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Icicles -> Brittle Ice | ![image](https://i.postimg.cc/C1ms13cn/SCR-20261013-nutl.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Large Fern | ![image](https://i.imgur.com/QCoLjrG.png) | The inverse of this recipe is available in [Better Unpackables](https://github.com/Classics-Craftworks/Better-Unpackables).
 | Mushroom Stem | ![image](https://i.imgur.com/TSnD8kc.png) | Two of each Mushroom are required - can be placed in any 2x2 arrangement
